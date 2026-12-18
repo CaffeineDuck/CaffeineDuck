@@ -10,40 +10,16 @@
                          '-`  |_|     '-`  |_|     '-`  |_|
                         /mmm/        /mmm/        /mmm/
 
-┌──┤ WHOAMI ├─────────▰▰▰
-│
-├─▣ Backend Engineer
-├─▣ Indentation Enjoyer
-├─▣ Async Awaiter 
-├─▣ Rust Cult Member
-├─▣ Hackathons Speed-Runner
-├─▣ Student
-│
-└───────────────────────────────▰▰▰
+
 
 ┌──┤ SOCIAL ├─────────▰▰▰
 │
 ├─◈ <a href="https://samrid.me">Website</a>
 ├─◈ <a href="https://linkedin.com/in/CaffeineDuck">Linkedin</a>
-├─◈ <a href="https://facebook.com/CaffeineDuck">Facebook</a>
 ├─◈ <a href="mailto:hello@samrid.me">E-Mail</a>
 │
 └───────────────────────────────▰▰▰
 
-┌──┤ RECENT BLOGS ├───────▰▰▰
-│
-├─◈ <a href="https://blog.samrid.me/data-race-in-python-despite-gil">GIL and Data Races | GIL | Python</a>
-├─◈ <a href="https://blog.samrid.me/handling-the-fear-of-asynchronous-file-handling-in-python">Asynchronous file handling | Async | Python</a>
-├─◈ <a href="https://blog.samrid.me/how-to-convert-the-type-of-functions-arguments-in-python-at-runtime">Convert argument's type at runtime | Typehints | Python</a>
-├─◈ <a href="https://blog.samrid.me/how-to-save-python-objects-in-redis">Save python objects in redis | Redis | Python </a>
-│
-└───────────────────────────────▰▰▰
-
-┌──┤ RECENT SESSIONS ├───────▰▰▰
-│
-├─▣ Month long Python Bootcamp on DRCFS
-│
-└───────────────────────────────▰▰▰
 </pre>
 
 <!-- Inspiration for this README was taken from https://github.com/thewhiteh4t/thewhiteh4t/tree/4e5b03f650c4f3622cd4292a203d06f71588fb3f -->
